@@ -2,7 +2,7 @@
 
 # 👋 Hi, I'm Rajat Kumar Das
 
-### 🚀 Full Stack Developer | Python (FastAPI) + Java (Spring Boot) | Building AI-Powered Systems
+#🚀 Full Stack Developer | Python (FastAPI) + Java (Spring Boot) | Building AI-Powered Systems
 
 </div>
 
