@@ -11,7 +11,7 @@ I'm a **Full Stack Developer** building end-to-end products — from database de
 I like writing **clean, scalable code**, designing systems that actually hold up under real traffic, and shipping things that solve real problems — not just tutorials.
 
 📍 India
-🔗 [LinkedIn](https://www.linkedin.com/in/rajat-das-063bb5228)
+🔗 [LinkedIn](https://linkedin.com/in/rajat-kumar-das-063bb5228)
 
 ---
 
