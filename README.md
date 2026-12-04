@@ -2,13 +2,17 @@
 
 # Hi, I'm Rajat Kumar Das 👋
 
-### Full-stack developer: Java (Spring Boot) + React · exploring AI agents with LangGraph
+### Full-stack developer · ☕ Java (Spring Boot) · 🐍 Python · ⚛️ React
 
 📍 India · [LinkedIn](https://linkedin.com/in/rajat-kumar-das-063bb5228)
 
 </div>
 
-I build complete products, from database schema and REST APIs to the web or mobile UI. My favourite problems are the backend ones: **exactly-once processing, auth, concurrency and clean API design**. I'm currently adding AI agents (LangGraph) to my toolkit.
+I build complete products, from database schema and REST APIs to the web or mobile UI.
+
+- ☕ **Java**: my main backend language. Spring Boot APIs with JWT auth, JPA and MySQL, plus the hard parts: exactly-once processing, concurrency and cryptography.
+- 🐍 **Python**: machine learning (scikit-learn), computer vision (OpenCV, MediaPipe), and now AI agents with FastAPI + LangGraph.
+- ⚛️ **React / React Native**: the web and mobile front ends for both.
 
 ---
 
@@ -41,6 +45,8 @@ I build complete products, from database schema and REST APIs to the web or mobi
 
 ## 🚀 Featured projects
 
+### ☕ Java
+
 | Project | What it is | Stack |
 |---|---|---|
 | 🔐 **[TheRJ-PayVault](https://github.com/TheRJHub/TheRJ-PayVault)** | Offline UPI-style payments relayed across a phone mesh and settled **exactly once**, with RSA-OAEP + AES-GCM encryption and a concurrency test that proves it | Java 17 · Spring Boot · JPA · H2 |
@@ -49,7 +55,14 @@ I build complete products, from database schema and REST APIs to the web or mobi
 | 🔗 **TrimURL** ([backend](https://github.com/TheRJHub/trimurl-backend) · [frontend](https://github.com/TheRJHub/trimurl-frontend)) | URL shortener with expiring links, redirects and click counts | Spring Boot · MySQL · React |
 | 💬 **Renoxa Chat** ([backend](https://github.com/TheRJHub/renoxa-backend) · [frontend](https://github.com/TheRJHub/renoxa-frontend)) | Real-time chat with rooms, private chats, typing indicators and message history | Spring Boot · WebSocket/STOMP · React · Docker |
 | 🧩 **[java-design-patterns](https://github.com/TheRJHub/java-design-patterns)** | Gang of Four patterns in plain Java, each built around a real-world example | Java |
-| 🤖 **[rPilot](https://github.com/TheRJHub/rPilot)** _(WIP)_ | Recruiter assistant that turns plain-English questions into candidate filters and summaries | Python · FastAPI · LangGraph |
+
+### 🐍 Python
+
+| Project | What it is | Stack |
+|---|---|---|
+| 🤖 **[rPilot](https://github.com/TheRJHub/rPilot)** _(WIP)_ | Recruiter assistant that turns plain-English questions into candidate filters and summaries | FastAPI · LangGraph · Pydantic · pytest |
+| 📧 **[Spam Detector](https://github.com/TheRJHub/spam_detector_project)** | Classifies messages as spam or not spam with a Naive Bayes model, served in a Streamlit web app | scikit-learn · pandas · Streamlit |
+| 🖐️ **[Hand Gesture Detection](https://github.com/TheRJHub/hand-gesture-project)** | Real-time hand tracking from the webcam, drawing 21 landmarks per hand | OpenCV · MediaPipe |
 
 ---
 
